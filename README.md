@@ -74,10 +74,3 @@ Lekka, hostowana lokalnie aplikacja do domowej inwentaryzacji i śledzenia zawar
    * Podłącz iPhone'a kablem USB, przeciągnij plik `App.ipa` do okna Sideloadly i podpisz go swoim darmowym kontem Apple ID.
    * Na iPhonie przejdź do **Ustawienia → Ogólne → VPN i zarządzanie urządzeniami**, aby zaufać swojemu certyfikatowi deweloperskiemu, a następnie włącz **Tryb dewelopera** w sekcji **Prywatność i ochrona**.
    * Przy pierwszym uruchomieniu aplikacji zezwól na dostęp do **Sieci lokalnej**, aby aplikacja mogła komunikować się z Twoim serwerem Node.js.
-
----
-
-## Prywatność i bezpieczeństwo
-
-* Baza danych (`*.sqlite`) oraz lokalna konfiguracja sieciowa (`capacitor.config.json`) są wykluczone za pomocą pliku `.gitignore`, dzięki czemu prywatne spisy rzeczy i lokalne adresy IP nigdy nie trafiają do repozytorium.
-* Upewnij się, że zapora sieciowa (Firewall) na Twoim komputerze zezwala na przychodzące połączenia TCP na porcie `3000` w ramach prywatnej sieci domowej.
